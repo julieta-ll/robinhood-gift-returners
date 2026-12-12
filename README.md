@@ -2,6 +2,8 @@
 
 **Exclusive content from the coldest creators on the internet.**
 
+👉 **[See the vision on one page](https://claude.ai/artifact/SXPcJR4mNBE5fzFMvUo6e9)**
+
 ## The pitch
 
 Snowmen and snowwomen are seasonal creators. Each one has about three weeks to build a fanbase before they melt. You subscribe to your favourites, unlock their "spicy" content and tip in snowballs to keep them going.
